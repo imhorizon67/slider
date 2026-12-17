@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Quiet Morning">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#253c43"/><stop offset="1" stop-color="#82917a"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#f2d9a5" stop-opacity=".95"/><stop offset="1" stop-color="#e4b77e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#0d1718" stop-opacity="0"/><stop offset="1" stop-color="#0d1718" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="970" cy="330" r="330" fill="url(#sun)"/>
+  <circle cx="970" cy="330" r="92" fill="#f2d9a5" opacity=".82"/>
+  <path d="M0 620 L250 360 430 540 690 270 960 590 1190 350 1600 650 V900 H0Z" fill="#82917a" opacity=".9"/>
+  <path d="M0 700 L270 520 500 680 780 430 1060 690 1330 480 1600 700 V900 H0Z" fill="#3c5a50"/>
+  <path d="M0 760 Q300 650 590 760 T1180 740 T1600 760 V900 H0Z" fill="#172a27" opacity=".75"/>
+  <rect width="1600" height="900" fill="url(#shade)"/>
+</svg>

@@ -1,0 +1,70 @@
+/* Minimal layout only. No animation or transition effects. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  width: min(800px, 100%);
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+.slider {
+  position: relative;
+  width: 100%;
+}
+
+.slides {
+  width: 100%;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  height: auto;
+}
+
+.slide.is-active {
+  display: block;
+}
+
+button {
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.previous,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.previous {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.dot.is-active {
+  font-weight: bold;
+  outline: 2px solid currentColor;
+}
